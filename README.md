@@ -161,7 +161,7 @@ Follow @devankit624 for more projects.
 
 Made with ☕ Java & 🍃 Spring Boot
 
-© 2026 DEVANKIT624 | All Rights Reserved
+© 2026 devankit624 | All Rights Reserved
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=130&section=footer" width="100%"/>
 
