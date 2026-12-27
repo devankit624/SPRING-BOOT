@@ -1,69 +1,72 @@
 <div align="center">
 
-☕ Spring Boot Project
-🚀 Powerful • Scalable • Production Ready
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=SPRING%20BOOT&fontSize=55&fontColor=6DB33F&fontAlignY=38&desc=POWERED%20BY%20JAVA&descSize=20&descAlignY=58&descColor=FFFFFF" width="100%"/>
 
-!Spring Boot !Java !Maven
+<br/>
 
-Developed with ❤️ by @devankit624
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="110" height="110" alt="Spring Logo"/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="110" height="110" alt="Java Logo"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=6DB33F&height=3&section=header" width="100%"/>
+🚀 Spring Boot Development
+Building Modern • Scalable • Powerful Applications
+
+<p>
+<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</p>
+
+👨‍💻 Developed & Maintained by @devankit624
+
+![GitHub followers](https://img.shields.io/github/followers/devankit624?style=social) ![GitHub stars](https://img.shields.io/github/stars/devankit624?style=social)
 
 </div>
 
-👨‍💻 Author
+🌟 About The Project
 
-<table>
-<tr>
-<td>
-<img src="https://github.com/devankit624.png" width="100" style="border-radius:50%"/>
-</td>
-<td>
-### Devankit624
+Welcome to my Spring Boot & Java Development Repository!
 
-Java Developer | Spring Boot Enthusiast
+This repository showcases backend development using Java and the Spring Boot ecosystem.
 
-GitHub: @devankit624
-Passionate about building scalable backend applications.
-Creating clean, efficient, and maintainable code.
+Designed with clean code, scalable architecture, and modern development practices.
 
-</td>
-</tr>
-</table>
+🛠️ Technology Stack
 
-📌 About The Project
+<div align="center">
 
-Welcome to this Spring Boot application!
+Technology	Logo	Purpose
+Java	<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="35"/>	Core Programming
+Spring Boot	<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="35"/>	Backend Framework
+MySQL	<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="35"/>	Database
+Maven	<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg" width="35"/>	Build Tool
+Git	<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="35"/>	Version Control
+GitHub	<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="35"/>	Code Hosting
 
-This project is built using Spring Boot, a powerful Java framework designed to simplify the development of stand-alone, production-ready applications.
+</div>
 
 ✨ Features
-⚡ Fast and efficient application development.
-🧩 Modular and scalable architecture.
-🔗 RESTful API integration.
-🔒 Secure and maintainable code structure.
-🛠️ Easy configuration and deployment.
-📦 Maven-based dependency management.
-🛠️ Tech Stack
-Technology	Purpose
-☕ Java	Core Programming Language
-🍃 Spring Boot	Backend Framework
-🌐 Spring Web	REST API Development
-📦 Maven	Dependency Management
-🗄️ MySQL	Database (if configured)
-🔧 Git & GitHub	Version Control
+🚀 High-performance backend development.
+🍃 Spring Boot auto-configuration.
+🌐 RESTful API development.
+🔐 Secure application architecture.
+🗄️ Database connectivity.
+📦 Maven dependency management.
+🧩 Clean and modular code structure.
+⚡ Easy application deployment.
 📂 Project Structure
 text
-spring-boot-project/
+SPRING-BOOT-PROJECT/
 │
 ├── src/
 │   ├── main/
 │   │   ├── java/
-│   │   │   └── com/example/
+│   │   │   └── com/example/project/
 │   │   │       ├── controller/
 │   │   │       ├── service/
 │   │   │       ├── repository/
-│   │   │       ├── model/
+│   │   │       ├── entity/
 │   │   │       └── Application.java
 │   │   │
 │   │   └── resources/
@@ -76,64 +79,90 @@ spring-boot-project/
 ├── pom.xml
 └── README.md
 
-🚀 Getting Started
-1. Clone the Repository
+⚙️ Installation & Setup
+1. Clone Repository
 bash
 git clone https://github.com/devankit624/YOUR-REPOSITORY.git
 
-2. Navigate to Project
+2. Open Project
 bash
 cd YOUR-REPOSITORY
 
-3. Build the Project
+3. Build Application
 bash
 mvn clean install
 
-4. Run the Application
+4. Run Spring Boot
 bash
 mvn spring-boot:run
 
-5. Access Application
+5. Open in Browser
 text
 http://localhost:8080
 
-⚙️ Requirements
-
-Make sure you have installed:
-
-Java JDK 17 or higher
-Maven 3.8+
-IntelliJ IDEA / Eclipse / VS Code
-MySQL (if database integration is enabled)
-📸 Screenshots
-
-Add your project screenshots here.
-
-md
-![Project Screenshot](screenshots/home.png)
-
-🤝 Contributing
-
-Contributions, issues, and feature requests are welcome!
-
-Fork this repository.
-Create a new branch.
-Make your changes.
-Submit a Pull Request.
-📜 License
-
-This project is available for learning and development purposes. Add your preferred license before distributing it.
+📋 Prerequisites
+Requirement	Version
+Java JDK	17+
+Spring Boot	3.x+
+Maven	3.8+
+IDE	IntelliJ IDEA / Eclipse / VS Code
+Database	MySQL (optional)
+📸 Project Preview
 
 <div align="center">
 
-⭐ Show Some Love!
+Application Screenshots
 
-If you like this project, don't forget to give it a ⭐ on GitHub!
+Add your application screenshots here.
 
-Made with ☕ and ❤️ by Devankit624
+<img src="https://placehold.co/900x450/17212b/6DB33F?text=YOUR+SPRING+BOOT+PROJECT+PREVIEW" width="90%" alt="Project Preview"/>
 
-![GitHub](https://img.shields.io/badge/GitHub-devankit624-181717?style=for-the-badge&logo=github)
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6DB33F&height=100&section=footer" width="100%"/>
+🤝 Contributing
+
+Contributions are always welcome!
+
+Fork the repository.
+Create your feature branch.
+Commit your changes.
+Push to your branch.
+Open a Pull Request.
+👨‍💻 About the Developer
+
+<div align="center">
+
+<img src="https://github.com/devankit624.png" width="130" alt="Devankit624 GitHub Avatar"/>
+
+DEVANKIT624
+
+Java Developer | Spring Boot Enthusiast
+
+Passionate about Java, backend development, APIs, and building real-world applications.
+
+<a href="https://github.com/devankit624">
+<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</div>
+
+⭐ Support
+
+If you find this repository useful:
+
+Give it a ⭐ Star.
+Fork the repository.
+Share it with other developers.
+Follow @devankit624 for more projects.
+
+<div align="center">
+
+💚 CODE WITH PASSION. BUILD WITH JAVA.
+
+Made with ☕ Java & 🍃 Spring Boot
+
+© 2026 DEVANKIT624 | All Rights Reserved
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=130&section=footer" width="100%"/>
 
 </div>
