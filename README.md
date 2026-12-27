@@ -82,7 +82,7 @@ SPRING-BOOT-PROJECT/
 ⚙️ Installation & Setup
 1. Clone Repository
 bash
-git clone https://github.com/devankit624/YOUR-REPOSITORY.git
+https://github.com/devankit624/SPRING-BOOT.git
 
 2. Open Project
 bash
