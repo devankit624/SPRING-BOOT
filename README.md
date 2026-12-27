@@ -134,7 +134,7 @@ Open a Pull Request.
 
 <img src="https://github.com/devankit624.png" width="130" alt="Devankit624 GitHub Avatar"/>
 
-DEVANKIT624
+devankit624
 
 Java Developer | Spring Boot Enthusiast
 
